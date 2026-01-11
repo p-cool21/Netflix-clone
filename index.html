@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+
+</head>
+<style>
+    *{
+        padding: 0;
+        margin: 0;
+    }
+    body{
+        background-image:url(backgroundimage.jpg) ;
+        justify-content: space-between;
+    }
+    .logo{
+        color: red;
+        font-family:'Bebas Neue', sans-serif;
+        letter-spacing: 2px;
+        font-size: 48px;
+        
+        padding-left: 20px;
+        
+    }
+    .banner{
+        background: linear-gradient(
+         rgba(0, 0, 0, 0.7),
+         rgba(0, 0, 0, 0.7)
+         );
+        width: 100%;
+        height: 200vh;
+        background-size: cover;
+        background-position: center;
+        
+
+    }
+   .signin-btn{
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 3px;
+   }
+   .navbar{
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+    padding: 20px;
+   }
+   .language{
+    background-color: black;
+    color: white;
+    border: 1px solid white;
+    padding: 6px 10px;
+    border-radius: 3px;
+   }
+.nav-right{
+  justify-content: space-between;
+  display: flex;                    
+  align-items: center;
+  gap: 15px;                       
+}
+.hero{
+    text-align: center;
+    height:80vh;
+    display: flex;
+    
+    justify-content: center;
+}
+
+.hero-content{
+    color: white;
+    margin-top: 120px;
+}
+.hero-content h4{
+    margin-top:12px;
+    font-weight: normal;
+}
+.email-box{
+ margin-top: 20px;
+    display: flex;
+    
+    justify-content: center;
+    gap: 10px;
+}
+.email-box input{
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 14px;
+    width: 300px;
+    font-size: 16px;
+    border: none;
+    outline: none;
+}
+.get-started{
+        background-color: red;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 3px;
+}
+</style>
+<body>
+    <header class="banner">
+    <nav class="navbar">
+   <h1 class="logo">NETFLIX</h1>
+   <div class="nav-right">
+   <select class="language" name="language" id="language">
+    <option value="English">🌐 English</option>
+    <option value="Marathi">Marathi</option>
+    <option value="Hindi">Hindi</option>
+    <option value="Telgu">Telgu</option>
+    <option value="Tamil">Tamil</option>
+    <option value="Panjabi">Panjabi</option>
+    </select>
+   <button class="signin-btn">SignIn</button>
+  </div></nav>
+    
+
+    <section class="hero">
+   <div class="hero-content">
+    <h1>Unlimited Movies TV,Shows & More</h1>
+    
+    <h4>Watch anywhere.Cancel anytime</h4>
+    <br>
+    <h4>Ready to Watch? Enter your email to create or restart your membership.</h4>
+    
+    <div class="email-box">
+    <input type="Email"  placeholder="Enter Your Email here">
+    <button class="get-started">Get Started</button>
+    </div></div>
+    </section>
+   </header>
+
+</body>
+</html>
